@@ -59,8 +59,8 @@ Cliente:
 | RNF1          | Serviços Web,hospedados em servidor                                                  |         |
 | RNF2          | Banco de dados, persistente para armazenar os dados                                  |         |
 | RNF3          | Integridade e segurança nos dados armazenados                                        |         |
-| RNF8          | Use de Design responsivo nas interfaces Gráficas                                     |         |
-| RNF10         | Compatibilidade mínima com navegadores Mozilla Firefox e Google Chrome               |         |
+| RNF4          | Use de Design responsivo nas interfaces Gráficas                                     |         |
+| RNF5         | Compatibilidade mínima com navegadores Mozilla Firefox e Google Chrome               |         |
 
 ### Regras de Negócios
 | Identificador | Descrição                                                                                                                         |Prioridade| Depende |
