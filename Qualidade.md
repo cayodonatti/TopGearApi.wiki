@@ -4,4 +4,4 @@ O controle de qualidade será feito em duas linhas:
 
 ![Complexidade](https://i.imgur.com/u4hpB1K.png)
 
-![](https://pasteboard.co/GLTxozP.png)
+![](https://imgur.com/8duDy2p.png)
