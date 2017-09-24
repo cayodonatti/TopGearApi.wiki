@@ -4,4 +4,4 @@ O controle de qualidade será feito em duas linhas:
 
 ![Complexidade](https://i.imgur.com/u4hpB1K.png)
 
-![Complexidade](https://ibb.co/g3zir5)
+![Complexidade](https://ibb.co/g3zir5.jpg)
