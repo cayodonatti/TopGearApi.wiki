@@ -1,4 +1,4 @@
-O controle de qualidade pode ser acompanhado nos links:  
+O controle de qualidade, bem como os gates de qualidade selecionados, podem ser acompanhados nos links:  
 https://sonarcloud.io/dashboard?id=topgearapi  
 https://sonarcloud.io/dashboard?id=topgearwebsite  
 
