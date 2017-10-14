@@ -1,1 +1,0 @@
-![CANVAS](http://i.imgur.com/ZFoNrRT.png)
