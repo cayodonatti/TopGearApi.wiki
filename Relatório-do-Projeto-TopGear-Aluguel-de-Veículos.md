@@ -184,10 +184,31 @@ O projeto de persistência de dados foi feito completamente utilizando a abordag
 ![Modelo Banco](https://i.imgur.com/419YBBg.png)  
 
 # Gerência de Qualidade  
+## Qualidade de Código
 O nosso controle de qualidade de código é feito pelo Sonar e pode ser acompanhado nos links:  
 https://sonarcloud.io/dashboard?id=topgearapi  
 https://sonarcloud.io/dashboard?id=topgearwebsite  
   
-Foi utilizado o controle de qualidade proposto pelo Sonar por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Vale ressaltar que o Sonar só leva em conta problemas que surgiram após a análise inicial do projeto nos limites de qualidade. Mesmo o Sonar não levando bugs "legado" em conta, nós estamos trabalhando para que estes sejam reduzidos.  
+Foi utilizado o controle de qualidade proposto pelo Sonar por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Nosso objetivo é manter o rating A em todos os quesitos analisados.  
 Optamos por ignorar completamente as partes do projeto que possuem código gerado automaticamente na análise do Sonar, visto que o objetivo é avaliar o trabalho da NOSSA equipe, e não das equipes que criaram as ferramentas e plugins que estamos utilizando. Vale ressaltar que essa análise pode ser válida em alguns outros casos.  
+Os padrões impostos pelo Sonar para obter o rating A são listados abaixos:  
+![Métricas Sonar](https://i.imgur.com/Z9fchIU.png)  
+
+A variação dos quesitos de qualidade de cada projeto pode ser acompanhada em:  
+* [API](https://sonarcloud.io/project/activity?id=topgearapi)
+* [Website](https://sonarcloud.io/project/activity?id=websitetoken)  
+
+## Qualidade de Projeto  
+A qualidade de projeto será definida com base em duas métricas:
+
+* Pontuação planejada/entregue dentro do prazo de cada sprint
+* 
+
+### Pontuação planejada/entregue por sprint
+![Gráfico 1](https://imgur.com/tmXUR9k)
+
+Por se tratar de uma única variável avaliada ao longo do tempo foi escolhido o gráfico XMr. O gráfico superior mostra a progressão da porcentagem entregue em relação à uma média superior e inferior aceitável, enquanto o gráfico inferior mostrar a progressão da variação entre as porcentagens entregues em cada sprint.
+
+### Quantidade de funcionalidades entregue por sprint
+
 
