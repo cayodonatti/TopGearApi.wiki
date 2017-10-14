@@ -170,7 +170,7 @@ Assim, foram escolhidas as seguintes ferramentas à partir da escolha da platafo
 
 O projeto de persistência de dados foi feito completamente utilizando a abordagem CodeFirst e a ferramenta EntityFramework. Dessa forma, o modelo de persistência é gerado automaticamente à partir das classes de domínio criadas no modelo de dados. Segue abaixo a estrutura do banco:  
 
-![https://i.imgur.com/419YBBg.png](Modelo Banco)  
+![Modelo Banco](https://i.imgur.com/419YBBg.png)  
 
 # Gerência de Qualidade  
 O nosso controle de qualidade de código é feito pelo Sonar e pode ser acompanhado nos links:  
