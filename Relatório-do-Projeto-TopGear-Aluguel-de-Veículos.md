@@ -95,10 +95,13 @@ Este gráfico apresenta o trabalho do time nas últimas semanas:
 [![Throughput Graph](https://graphs.waffle.io/cayodonatti/TopGearApi/throughput.svg)](https://waffle.io/cayodonatti/TopGearApi/metrics/throughput)  
 
 ## Burndown  
-O Burndown por sprint pode ser visualizado no nosso [Waffle.](https://waffle.io/cayodonatti/TopGearApi/metrics/burndown). Basta selecionar uma sprint no filtro e o gráfico será gerado.  
+O Burndown por sprint pode ser visualizado no nosso Waffle:  
+* [Segunda Entrega](https://waffle.io/cayodonatti/TopGearApi/metrics/burndown?milestone=Segunda%20Entrega)
+* [Terceira Entrega](https://waffle.io/cayodonatti/TopGearApi/metrics/burndown?milestone=Terceira%20entrega)
+* [Última Entrega](https://waffle.io/cayodonatti/TopGearApi/metrics/burndown?milestone=%C3%9Altima%20entrega)
 
 ## Velocidade do time  
-Na segunda entrega (a primeira que teve o backlog planejado), nosso time foi capaz de produzir 48 pontos de esforço (de acordo com o peso de cada atividade planejada no nosso Waffle) no período de um mês.  
+Na segunda entrega (a primeira que teve o backlog planejado), nosso time foi capaz de produzir 48 pontos de esforço (de acordo com o peso de cada atividade planejada no nosso Waffle) no período de um mês. A determinação dos pontos de esforço de cada atividade foi feita utilizando a técnica de Planning Poker e a experiência de cada um dos desenvolvedores no tipo de atividade à ser realizada.  
 
 # Gestão de Configuração  
 ## GitFlow
@@ -120,22 +123,22 @@ Uma imagem vale mais que mil palavras: segue um infográfico simplificado da nos
 
 ![4Dummies](https://i.imgur.com/V56caF9.png)
 
-
-# Gerência de Qualidade  
-O controle de qualidade pode ser acompanhado nos links:  
-https://sonarcloud.io/dashboard?id=topgearapi  
-https://sonarcloud.io/dashboard?id=topgearwebsite  
-  
-Foi utilizado o controle de qualidade proposto pelo Sonar, por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Vale ressaltar que o Sonar só leva em conta problemas que surgiram após a análise inicial do projeto nos limites de qualidade. Mesmo o Sonar não levando bugs "legado" em conta, nós estamos trabalhando para que estes sejam reduzidos.
-
-Na sprint atual, ainda não temos dados suficientes para geração dos gráficos de controle. À partir de 02/10, os dados serão coletados semanalmente nas segundas-feiras, e serão gerados os gráficos X-bar S e X-Bar mR.  
-O projeto da API será pouquíssimo alterado deste ponto em diante, e por esse motivo os gráficos terão como base o projeto do WebSite.  
+O mesmo processo ocorre para a Branch Dev, com exceção do Deploy. Todos os builds feitos pelo AppVeyor geram uma notificação com o Status do build (completed, failed) via Slack.  
 
 ## Tecnologias Utilizadas  
-As seguintes tecnologias serão utilizadas:
+Segue abaixo um detalhamento das tecnologias citadas nas seções anteriores:  
 
-* .NET (C#): é a plataforma mais utilizada no mercado capixaba, e o C# é uma das linguagens com mais amplo suporte e questões respondidas no StackOverflow
 * AppVeyor: é um serviço de integração e entrega contínua desenvolvido para a plataforma .NET. É de fácil configuração e alta confiabilidade
 * Slack: serviço de mensagens, será utilizado para mensagens relativas à builds e deploys
 * GitHub: um dos serviços mais populares de versionamento de código, de fácil integração com outras tecnologias como o AppVeyor
 * Azure: utilizado para hospedagem do Website por oferecer um plano gratuito para estudantes
+* Sonar: uma ferramenta de avaliação de código: ele dá uma "nota" para este à partir de padrões de projeto e Clean Code, sugerindo melhoras e apontando riscos  
+
+# Gerência de Qualidade  
+O nosso controle de qualidade de código é feito pelo Sonar e pode ser acompanhado nos links:  
+https://sonarcloud.io/dashboard?id=topgearapi  
+https://sonarcloud.io/dashboard?id=topgearwebsite  
+  
+Foi utilizado o controle de qualidade proposto pelo Sonar por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Vale ressaltar que o Sonar só leva em conta problemas que surgiram após a análise inicial do projeto nos limites de qualidade. Mesmo o Sonar não levando bugs "legado" em conta, nós estamos trabalhando para que estes sejam reduzidos.  
+Optamos por ignorar completamente as partes do projeto que possuem código gerado automaticamente na análise do Sonar, visto que o objetivo é avaliar o trabalho da NOSSA equipe, e não das equipes que criaram as ferramentas e plugins que estamos utilizando. Vale ressaltar que essa análise pode ser válida em alguns outros casos.  
+
