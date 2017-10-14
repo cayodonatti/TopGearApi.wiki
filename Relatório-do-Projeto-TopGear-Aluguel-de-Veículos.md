@@ -72,7 +72,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ## Modelagenm de Processos
 ### Processo de Locação
-![Diagrama de Classes](https://imgur.com/2JOzfgr.png)  
+![Processo de Locação](https://imgur.com/fm91M4u.png)  
 
 # Gestão de Projetos  
 ## Project Model Canvas  
