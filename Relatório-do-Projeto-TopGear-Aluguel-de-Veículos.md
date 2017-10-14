@@ -134,6 +134,27 @@ Segue abaixo um detalhamento das tecnologias citadas nas seções anteriores:
 * Azure: utilizado para hospedagem do Website por oferecer um plano gratuito para estudantes
 * Sonar: uma ferramenta de avaliação de código: ele dá uma "nota" para este à partir de padrões de projeto e Clean Code, sugerindo melhoras e apontando riscos  
 
+# Projeto de Software  
+Nossa macro-arquitetura é subdividida em dois grande projetos: uma API que faz todo o controle de lógica de negócio e banco de dados, e uma camada de apresentação para disponibilizar os serviços ao usuário final. Essas duas camadas são totalmente independentes. Esse isolamento foi decidido por conta de uma característica exigida na disciplina de Comércio Eletrônico: o serviço deve ser independente e de fácil utilização por terceiros.
+
+## API
+A arquitetura da nossa API foi montada à partir do princípio da modularidade: cada camada é responsável por um tipo de atividade e pode ser facilmente desacoplada das camadas restante. As seções à seguir detalham as responsabilidades de cada camada.  
+### Camada de Interface com o usuário (TopGearApi)
+Nesta camada são disponibilizadas ao usuário final as funções disponíveis na API. Ela foi implementada com a arquitetura MVC, onde temos três camadas:
+* Visão: representa a parte visivel ao usuário. No nosso caso, temos as telas de documentação da API
+* Modelo: representa os modelos de requisições com as quais a API trabalha.
+* Controle: essa camada é a que faz validações iniciais com base nos modelos e, caso esteja tudo OK, direciona o processamento para a camada de lógica de negócio.  
+### Camada de Lógica de Negócio (TopGearApi.DataAcess)  
+Essa camada fica entre a camada de Interface e a camada de dados. Ela é responsável pela lógica de negócio e faz todo o processamento dos dados oriundos da camada de dados.  
+### Camada de Modelos (TopGearApi.Domain)
+Nesta camada ficam todos os Modelos utilizados pelas outras camadas. É utilizada por todas as outras camadas, mas só é fortemente trabalhada na camada de Lógica de Negócio já que as outras camadas trabalham principalmente na transmissão de dados.  
+### Camada de Dados (TopGearApi.Data)
+Nesta camada é definida a arquitetura do banco de dados. As estruturas são definidas á partir da camada de Modelos de forma automática, e por isso mudanças nesta não afetam a camada de Dados.  
+### Camada de Testes (TopGearApi.Test)
+Esta camada é responsável por garantir que todas as outras camadas estão funcionando individualmente e em conjunto.  
+
+## Website (Camada de Apresentação)
+
 # Gerência de Qualidade  
 O nosso controle de qualidade de código é feito pelo Sonar e pode ser acompanhado nos links:  
 https://sonarcloud.io/dashboard?id=topgearapi  
