@@ -213,5 +213,5 @@ Por se tratar de uma única variável avaliada ao longo do tempo foi escolhido o
 Acreditamos que os professores têm capacidade de fazer uma avaliação mais completa do trabalho do que nós alunos. Dessa forma, a média das notas obtidas também será uma métrica de qualidade, uma espécie de feedback do "cliente final".  
 
 Esta métrica ainda não possui gráfico gerado pois depende de pelo menos uma nota de cada disciplina.  
-O gráfico gerado é do tipo X-Bar R, mostrando as médias obtidas no gráfico superior e tanto a variação das notas no gráfico inferior.
+O gráfico gerado é do tipo X-Bar R, mostrando as médias obtidas no gráfico superior e a variação das notas no gráfico inferior.
 
