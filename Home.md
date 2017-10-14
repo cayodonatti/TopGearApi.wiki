@@ -82,6 +82,8 @@ O PMC está disponível [ no nosso GoogleDrive. ](https://drive.google.com/file/
 O backlog completo do trabalho e as funcionalidades à serem desenvolvidas/em desenvolvimento na sprint atual podem ser acompanhados pelo link:  
 https://waffle.io/cayodonatti/TopGearApi  
 
+As histórias de usuário e macro-funcionalidades principais se encontram categorizadas no nosso [Google Drive.](https://docs.google.com/spreadsheets/d/11qHYgpIOdLoUAmHY7qbrtBlcN3UQwWUGqu5qv-g9kZU/edit#gid=0)  
+
 As funcionalidades da primeira sprint não aparecem no planejamento porque foram feitas conforme a necessidade inicial do semestre, onde não havia sido feito o planejamento mas já havia cobrança por parte dos professores. As funcionalidades planejadas para cada entrega seguinte podem ser acompanhadas em:  
  
 * [Segunda Entrega](https://waffle.io/cayodonatti/TopGearApi?milestone=Segunda%20Entrega)
