@@ -11,43 +11,14 @@ http://topgearapi.azurewebsites.net/help
 Cayo Donatti  
 Ricardo Sabaini  
 
-## Minimundo  
+# Minimundo  
 TopGear é uma empresa de aluguel de veículos. Para alugar um veículo, o cliente precisa selecionar uma entre as categorias, um modelo específico ou uma faixa de preços, e à partir desse filtro são apresentados os veículos disponíveis, bem como os dados e preços do serviço, que variam de acordo com o preço, luxo e período de aluguel dos modelos de carro. O cliente seleciona um dos veículos disponíveis e determina então o período de aluguel, os serviços extras que deseja (seguro, combustível) e local de retirada/entrega do veículo.  
   
 Caso o cliente não tenha cadastro, este deve ser feito, pegando os dados do cliente (Nome, CPF, Email, Endereço e Telefone) e os dados do cartão para pagamento (Número e Código verificador). Deve então ser oferecido ao cliente um serviço de passagens aéreas do parceiro, conforme disponibilidade e período de aluguel do veículo, e levando em conta o local de retirada e endereço do cliente (passagens que vão do endereço do cliente ao local de retirada). Finalizada a reserva, o veículo reservado deve ser retirado da lista de veículos disponíveis.  
   
 Na devolução do veículo, deve ser atualizada a localização do veículo. O veículo só deve ser disponibilizado para aluguel no prazo de um dia útil após a devolução, tempo em que ocorrerá a limpeza e reparos neste.  
 
-## Throughtput
-[![Throughput Graph](https://graphs.waffle.io/cayodonatti/TopGearApi/throughput.svg)](https://waffle.io/cayodonatti/TopGearApi/metrics/throughput)
-
-## Backlog do Projeto
-O backlog completo do trabalho e as funcionalidades à serem desenvolvidas/em desenvolvimento na sprint atual podem ser acompanhados pelo link:  
-https://waffle.io/cayodonatti/TopGearApi
-
-Nosso GitFlow será dividido em duas branches:  
-* Master, onde fica todo o trabalho funcional
-* Dev, onde fica o código em desenvolvimento  
-
-## GitFlow
-![GitFlow Paint](https://i.imgur.com/Uyo0D4u.png)  
-
-Esse GitFlow simplificado foi escolhido por conta das limitações de tráfego impostas pelos ambientes gratuitos utilizados, bem como o fato de não ser necessária a manutenção de código em produção (já que todo o serviço e website estão em desenvolvimento, logo, não há "produção"). Como só temos acesso a um único banco de dados (é possível criar mais, mas os recursos totais disponíveis são divididos entre estes), é preferível fazer os testes localmente e subir para a branch principal o código testado e funcional. A branch dev também é construída, mas não é feito deploy desta.  
-
-O controle de versão do banco de dados é feito utilizando Migrations com o Entity Framework. Para cada alteração no modelo de classes, é necessário rodar o comando "Add-Migration {nome}" no console do Package Manager do Visual Studio para gerar um script de alteração para o estado atual do banco de dados se equipar ao estado atual do modelo. Como ainda não há dados reais, o processo é simplificado e não necessita de tratamentos manuais. Para efetivar a alteração no banco, é necessário executar o comando "Update-Database", que verifica e realiza todas os scripts de migração ainda não executados no banco para o qual o Entity está configurado.  
-
-## Project Model Canvas  
-O PMC está disponível [ no nosso GoogleDrive. ](https://drive.google.com/file/d/0B4Iy_hvv6AoLbXV3bGlRNm5uTzg/view?usp=sharing )  
-
-## Qualidade  
-O controle de qualidade pode ser acompanhado nos links:  
-https://sonarcloud.io/dashboard?id=topgearapi  
-https://sonarcloud.io/dashboard?id=topgearwebsite  
-  
-Foi utilizado o controle de qualidade proposto pelo Sonar, por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Vale ressaltar que o Sonar só leva em conta problemas que surgiram após a análise inicial do projeto nos limites de qualidade. Mesmo o Sonar não levando bugs "legado" em conta, nós estamos trabalhando para que estes sejam reduzidos.
-
-Na sprint atual, ainda não temos dados suficientes para geração dos gráficos de controle. À partir de 02/10, os dados serão coletados semanalmente nas segundas-feiras, e serão gerados os gráficos X-bar S e X-Bar mR.  
-O projeto da API será pouquíssimo alterado deste ponto em diante, e por esse motivo os gráficos terão como base o projeto do WebSite.  
+# Modelagem  
 
 ## Diagrama de Casos de Uso
 ### Empresa
@@ -102,6 +73,46 @@ O projeto da API será pouquíssimo alterado deste ponto em diante, e por esse m
 ## Modelagenm de Processos
 ### Processo de Locação
 ![Diagrama de Classes](https://imgur.com/2JOzfgr.png)  
+
+# Gestão de Projetos  
+## Project Model Canvas  
+O PMC está disponível [ no nosso GoogleDrive. ](https://drive.google.com/file/d/0B4Iy_hvv6AoLbXV3bGlRNm5uTzg/view?usp=sharing )  
+
+## Backlog do Projeto
+O backlog completo do trabalho e as funcionalidades à serem desenvolvidas/em desenvolvimento na sprint atual podem ser acompanhados pelo link:  
+https://waffle.io/cayodonatti/TopGearApi  
+
+As funcionalidades da primeira sprint não aparecem no planejamento porque foram feitas conforme a necessidade inicial do semestre, onde não havia sido feito o planejamento mas já havia cobrança por parte dos professores. As funcionalidades planejadas para cada entrega seguinte podem ser acompanhadas em:  
+
+
+* [Segunda Entrega](https://github.com/cayodonatti/TopGearApi/milestone/1)
+* [Terceira Entrega](https://github.com/cayodonatti/TopGearApi/milestone/2)
+* [Última Entrega](https://github.com/cayodonatti/TopGearApi/milestone/3)
+
+## Throughtput
+[![Throughput Graph](https://graphs.waffle.io/cayodonatti/TopGearApi/throughput.svg)](https://waffle.io/cayodonatti/TopGearApi/metrics/throughput)  
+
+Nosso GitFlow será dividido em duas branches:  
+* Master, onde fica todo o trabalho funcional
+* Dev, onde fica o código em desenvolvimento  
+
+## GitFlow
+![GitFlow Paint](https://i.imgur.com/Uyo0D4u.png)  
+
+Esse GitFlow simplificado foi escolhido por conta das limitações de tráfego impostas pelos ambientes gratuitos utilizados, bem como o fato de não ser necessária a manutenção de código em produção (já que todo o serviço e website estão em desenvolvimento, logo, não há "produção"). Como só temos acesso a um único banco de dados (é possível criar mais, mas os recursos totais disponíveis são divididos entre estes), é preferível fazer os testes localmente e subir para a branch principal o código testado e funcional. A branch dev também é construída, mas não é feito deploy desta.  
+
+O controle de versão do banco de dados é feito utilizando Migrations com o Entity Framework. Para cada alteração no modelo de classes, é necessário rodar o comando "Add-Migration {nome}" no console do Package Manager do Visual Studio para gerar um script de alteração para o estado atual do banco de dados se equipar ao estado atual do modelo. Como ainda não há dados reais, o processo é simplificado e não necessita de tratamentos manuais. Para efetivar a alteração no banco, é necessário executar o comando "Update-Database", que verifica e realiza todas os scripts de migração ainda não executados no banco para o qual o Entity está configurado.  
+
+
+## Qualidade  
+O controle de qualidade pode ser acompanhado nos links:  
+https://sonarcloud.io/dashboard?id=topgearapi  
+https://sonarcloud.io/dashboard?id=topgearwebsite  
+  
+Foi utilizado o controle de qualidade proposto pelo Sonar, por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Vale ressaltar que o Sonar só leva em conta problemas que surgiram após a análise inicial do projeto nos limites de qualidade. Mesmo o Sonar não levando bugs "legado" em conta, nós estamos trabalhando para que estes sejam reduzidos.
+
+Na sprint atual, ainda não temos dados suficientes para geração dos gráficos de controle. À partir de 02/10, os dados serão coletados semanalmente nas segundas-feiras, e serão gerados os gráficos X-bar S e X-Bar mR.  
+O projeto da API será pouquíssimo alterado deste ponto em diante, e por esse motivo os gráficos terão como base o projeto do WebSite.  
 
 ## Tecnologias Utilizadas  
 As seguintes tecnologias serão utilizadas:
