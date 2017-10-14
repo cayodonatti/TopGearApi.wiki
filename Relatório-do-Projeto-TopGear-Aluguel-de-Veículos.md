@@ -155,6 +155,23 @@ Esta camada é responsável por garantir que todas as outras camadas estão func
 
 ## Website (Camada de Apresentação)
 
+## Plataforma de Implementação  
+A plataforma de implementação escolhida foi o .NET, por duas razões:
+* Familiaridade: os dois membros do grupo já trabalham com essa plataforma no dia-a-dia e estão familiarizados com as especificidades desta
+* Disponibilidade de ajuda e ferramentas: os dois membros do grupo já conhecem um leque de ferramentas para lidar com essa tecnologia específica, e há uma comunidade formada na internet para dar suporte a eventuais dificuldades encontradas  
+
+Assim, foram escolhidas as seguintes ferramentas à partir da escolha da plataforma de implementação: 
+* C#: é a linguagem de programação mais atual disponível na plataforma .NET
+* VisualStudio: é a melhor ferramenta de desenvolvimento para a plataforma .NET, construída especificamente para esta
+* Azure: é desenvolvido pela mesma empresa que criou a plataforma .NET (Microsoft), e por conta disso é o ambiente onde há uma grande facilidade de utilização quando se trata desta plataforma
+* EntityFramework: uma ferramenta de ORM para a plataforma .NET, também criada pela Microsoft
+
+## Projeto de Persistência de Banco de Dados
+
+O projeto de persistência de dados foi feito completamente utilizando a abordagem CodeFirst e a ferramenta EntityFramework. Dessa forma, o modelo de persistência é gerado automaticamente à partir das classes de domínio criadas no modelo de dados. Segue abaixo a estrutura do banco:  
+
+![https://i.imgur.com/419YBBg.png](Modelo Banco)  
+
 # Gerência de Qualidade  
 O nosso controle de qualidade de código é feito pelo Sonar e pode ser acompanhado nos links:  
 https://sonarcloud.io/dashboard?id=topgearapi  
