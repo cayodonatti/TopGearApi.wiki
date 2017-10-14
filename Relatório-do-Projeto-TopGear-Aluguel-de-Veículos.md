@@ -187,7 +187,7 @@ O projeto de persistência de dados foi feito completamente utilizando a abordag
 ## Qualidade de Código
 O nosso controle de qualidade de código é feito pelo Sonar e pode ser acompanhado nos links:  
 https://sonarcloud.io/dashboard?id=topgearapi  
-https://sonarcloud.io/dashboard?id=topgearwebsite  
+https://sonarcloud.io/dashboard?id=websitetoken 
   
 Foi utilizado o controle de qualidade proposto pelo Sonar por acreditarmos que este possui regras suficientemente boas para a nossa implementação. Nosso objetivo é manter o rating A em todos os quesitos analisados.  
 Optamos por ignorar completamente as partes do projeto que possuem código gerado automaticamente na análise do Sonar, visto que o objetivo é avaliar o trabalho da NOSSA equipe, e não das equipes que criaram as ferramentas e plugins que estamos utilizando. Vale ressaltar que essa análise pode ser válida em alguns outros casos.  
