@@ -83,28 +83,45 @@ O backlog completo do trabalho e as funcionalidades à serem desenvolvidas/em de
 https://waffle.io/cayodonatti/TopGearApi  
 
 As funcionalidades da primeira sprint não aparecem no planejamento porque foram feitas conforme a necessidade inicial do semestre, onde não havia sido feito o planejamento mas já havia cobrança por parte dos professores. As funcionalidades planejadas para cada entrega seguinte podem ser acompanhadas em:  
+ 
+* [Segunda Entrega](https://waffle.io/cayodonatti/TopGearApi?milestone=Segunda%20Entrega)
+* [Terceira Entrega](https://waffle.io/cayodonatti/TopGearApi?milestone=Terceira%20entrega)
+* [Última Entrega](https://waffle.io/cayodonatti/TopGearApi?milestone=%C3%9Altima%20entrega)  
 
-
-* [Segunda Entrega](https://github.com/cayodonatti/TopGearApi/milestone/1)
-* [Terceira Entrega](https://github.com/cayodonatti/TopGearApi/milestone/2)
-* [Última Entrega](https://github.com/cayodonatti/TopGearApi/milestone/3)
+Nesses links, é possível acompanhar todas as atividades planejadas e o esforço estimado para cada uma. A priorização foi utilizada aplicando a técnica MoSCoW direcionada às demandas de cada disciplina na qual o projeto está envolvido: isso significa que não necessariamente as funcionalidades entregues inicialmente seriam as mais relevantes para o cliente final, mas sim que foram mais relevantes para as entregas exigidas por cada professor.  
 
 ## Throughtput
+Este gráfico apresenta o trabalho do time nas últimas semanas:  
 [![Throughput Graph](https://graphs.waffle.io/cayodonatti/TopGearApi/throughput.svg)](https://waffle.io/cayodonatti/TopGearApi/metrics/throughput)  
 
+## Burndown  
+O Burndown por sprint pode ser visualizado no nosso [Waffle.](https://waffle.io/cayodonatti/TopGearApi/metrics/burndown). Basta selecionar uma sprint no filtro e o gráfico será gerado.  
+
+## Velocidade do time  
+Na segunda entrega (a primeira que teve o backlog planejado), nosso time foi capaz de produzir 48 pontos de esforço (de acordo com o peso de cada atividade planejada no nosso Waffle) no período de um mês.  
+
+# Gestão de Configuração  
+## GitFlow
 Nosso GitFlow será dividido em duas branches:  
 * Master, onde fica todo o trabalho funcional
 * Dev, onde fica o código em desenvolvimento  
 
-## GitFlow
 ![GitFlow Paint](https://i.imgur.com/Uyo0D4u.png)  
 
 Esse GitFlow simplificado foi escolhido por conta das limitações de tráfego impostas pelos ambientes gratuitos utilizados, bem como o fato de não ser necessária a manutenção de código em produção (já que todo o serviço e website estão em desenvolvimento, logo, não há "produção"). Como só temos acesso a um único banco de dados (é possível criar mais, mas os recursos totais disponíveis são divididos entre estes), é preferível fazer os testes localmente e subir para a branch principal o código testado e funcional. A branch dev também é construída, mas não é feito deploy desta.  
 
 O controle de versão do banco de dados é feito utilizando Migrations com o Entity Framework. Para cada alteração no modelo de classes, é necessário rodar o comando "Add-Migration {nome}" no console do Package Manager do Visual Studio para gerar um script de alteração para o estado atual do banco de dados se equipar ao estado atual do modelo. Como ainda não há dados reais, o processo é simplificado e não necessita de tratamentos manuais. Para efetivar a alteração no banco, é necessário executar o comando "Update-Database", que verifica e realiza todas os scripts de migração ainda não executados no banco para o qual o Entity está configurado.  
 
+## Build and Deploy Pipeline: Do GitHub ao Azure  
 
-## Qualidade  
+Uma imagem vale mais que mil palavras: segue um infográfico simplificado da nossa pipeline de configuração e entrega:  
+
+
+
+![4Dummies](https://i.imgur.com/V56caF9.png)
+
+
+# Gerência de Qualidade  
 O controle de qualidade pode ser acompanhado nos links:  
 https://sonarcloud.io/dashboard?id=topgearapi  
 https://sonarcloud.io/dashboard?id=topgearwebsite  
