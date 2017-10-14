@@ -154,6 +154,17 @@ Nesta camada é definida a arquitetura do banco de dados. As estruturas são def
 Esta camada é responsável por garantir que todas as outras camadas estão funcionando individualmente e em conjunto.  
 
 ## Website (Camada de Apresentação)
+A arquitetura do nosso Website foi dividida partir do princípio da modularidade: cada camada é responsável por um tipo de atividade e pode ser facilmente desacoplada das camadas restantes, a principal motivação é que a camada da Visão seja desacoplada da camada que consome os dados da API. As seções a seguir detalham as responsabilidades de cada camada. 
+
+###Camada de Interface com o usuário (TopGearWebSite)
+Nesta camada são disponibilizadas ao usuário final as funções disponíveis no WebSite. Ela foi implementada com a arquitetura MVC, onde temos três camadas:
+* Visão: representa a parte visível ao usuário. No nosso caso, temos as telas de exibição do WebSite.
+* Modelo: representa os modelos da Visão, onde esta foi mapeada.
+* Controle: essa camada é a que faz o processamento dos dados da visão e interage com a camada de acesso a API, também é responsável por fazer o redirecionamento das telas.
+###Camada de Testes (TopGearWebSite.Api)
+Esta camada é responsável por consumir os dados da API, disponibilizando todos os métodos que a API possui, aqui também estão os modelos de domínio que são espelhadas na camada TopGearApi.Domain.
+###Camada de Testes (TopGearWebSite.Teste)
+Esta camada é responsável por garantir que todas as outras camadas estão funcionando individualmente e em conjunto.
 
 ## Plataforma de Implementação  
 A plataforma de implementação escolhida foi o .NET, por duas razões:
