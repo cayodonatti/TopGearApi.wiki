@@ -27,7 +27,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ### Cliente
 
-![UseCaseCliente](https://imgur.com/mdbEOLB.png)
+![UseCaseCliente](https://imgur.com/eBfiola.png)
 
 ### Requisitos Funcionais
 | Identificador |                 Descrição                        |Prioridade|Depende |
