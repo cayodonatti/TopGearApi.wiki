@@ -1,11 +1,13 @@
 ## Project Model Canvas  
 O PMC está disponível [ no nosso GoogleDrive. ](https://drive.google.com/file/d/0B4Iy_hvv6AoLbXV3bGlRNm5uTzg/view?usp=sharing )  
 
-## Backlog do Projeto
-O backlog completo do trabalho e as funcionalidades à serem desenvolvidas/em desenvolvimento na sprint atual podem ser acompanhados pelo link:  
+## Backlog do Projeto  
+Um dos grandes problemas enfrentados pelo grupo foi a conciliação do que seria interessante entregar para o cliente final e o que foi efetivamente demandado pelos professores das disciplina envolvidas. Nossa forma de trabalho, então, ficou num meio termo entre esses dois mundos distintos: foi gerado um backlog com as histórias de usuário pertinentes, classificadas de acordo com o valor entre ao cliente, e um backlog com atividades específicas à serem desenvolvidas conforme as demandas.  
+
+O backlog das atividades específicas desenvolvidas/em desenvolvimento pode ser acompanhado em:  
 https://waffle.io/cayodonatti/TopGearApi  
 
-As histórias de usuário e macro-funcionalidades principais se encontram categorizadas no nosso [Google Drive.](https://docs.google.com/spreadsheets/d/11qHYgpIOdLoUAmHY7qbrtBlcN3UQwWUGqu5qv-g9kZU/edit#gid=0)  
+As histórias de usuário e macro-funcionalidades principais se encontram categorizadas e priorizadas no nosso [Google Drive.](https://docs.google.com/spreadsheets/d/11qHYgpIOdLoUAmHY7qbrtBlcN3UQwWUGqu5qv-g9kZU/edit#gid=0)  
 
 As funcionalidades da primeira sprint não aparecem no planejamento porque foram feitas conforme a necessidade inicial do semestre, onde não havia sido feito o planejamento mas já havia cobrança por parte dos professores. As funcionalidades planejadas para cada entrega seguinte podem ser acompanhadas em:  
  
@@ -13,7 +15,7 @@ As funcionalidades da primeira sprint não aparecem no planejamento porque foram
 * [Terceira Entrega](https://waffle.io/cayodonatti/TopGearApi?milestone=Terceira%20entrega)
 * [Última Entrega](https://waffle.io/cayodonatti/TopGearApi?milestone=%C3%9Altima%20entrega)  
 
-Nesses links, é possível acompanhar todas as atividades planejadas e o esforço estimado para cada uma. A priorização foi utilizada aplicando a técnica MoSCoW direcionada às demandas de cada disciplina na qual o projeto está envolvido: isso significa que não necessariamente as funcionalidades entregues inicialmente seriam as mais relevantes para o cliente final, mas sim que foram mais relevantes para as entregas exigidas por cada professor.  
+Nesses links, é possível acompanhar todas as atividades planejadas e o esforço estimado para cada uma. O critério primário de classificação de importância foi a demanda dos professores (vide: atividades exigidas primeiro são executadas primeiro), e quando cabível foi utilizada a importância pela classificação MoSCoW.   
 
 ## Throughtput
 Este gráfico apresenta o trabalho do time nas últimas semanas:  
