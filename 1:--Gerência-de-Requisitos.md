@@ -55,6 +55,9 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ![Diagrama de Classes](https://imgur.com/PxqYyNH.png)
 
+## Cenários
+https://docs.google.com/document/d/1luhWhSyN4kSIfNgVZ3Q-vpLCI7_JFvhIGvDYrqiqW48/edit?usp=sharing
+
 ## Modelagem de Processos
 ### Processo de Locação
 O Processo de locação está disponível [ no nosso GoogleDrive. ](https://drive.google.com/file/d/0B1eGlZFCaKLRd2sxczZ3VXFySXc/view?usp=sharing ) 
