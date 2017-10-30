@@ -2,6 +2,9 @@ Nossa macro-arquitetura é subdividida em dois grande projetos: uma API que faz 
 
 ## API
 A arquitetura da nossa API foi montada à partir do princípio da modularidade: cada camada é responsável por um tipo de atividade e pode ser facilmente desacoplada das camadas restante. As seções à seguir detalham as responsabilidades de cada camada.  
+
+![Arquitetura API](https://i.imgur.com/LXt2es6.png)
+
 ### Camada de Interface com o usuário (TopGearApi)
 Nesta camada são disponibilizadas ao usuário final as funções disponíveis na API. Ela foi implementada com a arquitetura MVC, onde temos três camadas:
 * Visão: representa a parte visivel ao usuário. No nosso caso, temos as telas de documentação da API
@@ -18,6 +21,8 @@ Esta camada é responsável por garantir que todas as outras camadas estão func
 
 ## Website (Camada de Apresentação)
 A arquitetura do nosso Website foi dividida partir do princípio da modularidade: cada camada é responsável por um tipo de atividade e pode ser facilmente desacoplada das camadas restantes, a principal motivação é que a camada da Visão seja desacoplada da camada que consome os dados da API. As seções a seguir detalham as responsabilidades de cada camada. 
+
+![Arquitetura Website](https://i.imgur.com/J9Uzcot.png)
 
 ### Camada de Interface com o usuário (TopGearWebSite)
 Nesta camada são disponibilizadas ao usuário final as funções disponíveis no WebSite. Ela foi implementada com a arquitetura MVC, onde temos três camadas:
