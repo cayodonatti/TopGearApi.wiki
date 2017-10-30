@@ -28,4 +28,4 @@ O Burndown por sprint pode ser visualizado no nosso Waffle:
 * [Última Entrega](https://waffle.io/cayodonatti/TopGearApi/metrics/burndown?milestone=%C3%9Altima%20entrega)
 
 ## Velocidade do time  
-Na segunda entrega (a primeira que teve o backlog planejado), nosso time foi capaz de produzir 48 pontos de esforço (de acordo com o peso de cada atividade planejada no nosso Waffle) no período de um mês. A determinação dos pontos de esforço de cada atividade foi feita utilizando a técnica de Planning Poker e a experiência de cada um dos desenvolvedores no tipo de atividade à ser realizada.  
+Nosso time é capaz de produzir 65 pontos de esforço (de acordo com o peso de cada atividade planejada no nosso Waffle) no período de um mês (um sprint). O Waffle tem a funcionalidade de exibir os pontos de esforço finalizados em uma sprint, e a nossa velocidade é dada pela média dos pontos realizados por sprint (que dura um mês). A determinação dos pontos de esforço de cada atividade foi feita utilizando a técnica de Planning Poker e a experiência de cada um dos desenvolvedores no tipo de atividade à ser realizada.  
