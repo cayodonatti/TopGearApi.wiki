@@ -18,6 +18,8 @@ Os testes podem ser encontrados em:
 * [Testes unitários da API](https://github.com/cayodonatti/TopGearApi/tree/master/TopGearApi.Test)
 * [Features e casos de uso do Website](https://github.com/ricardosa1992/TopGearWebSite/tree/master/TopGearWebSite.test)
 
+Os testes são executados automaticamente no processo de build pelo AppVeyor. Caso algum teste falhe, o deploy é cancelado.  
+
 ## Qualidade de Projeto  
 A qualidade de projeto será definida com base em duas métricas:
 
