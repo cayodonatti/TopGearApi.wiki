@@ -16,7 +16,7 @@ A variação dos quesitos de qualidade de cada projeto pode ser acompanhada em:
 Tanto a API quanto o WebSite possuem testes automatizados. Na API foram utilizados testes unitários simples em virtude da natureza da aplicação (requisição - resposta), enquanto no Website foi utilizada a abordagem BDD, focando os testes no comportamento geral esperado da aplicação.  
 Os testes podem ser encontrados em:  
 * [Testes unitários da API](https://github.com/cayodonatti/TopGearApi/tree/master/TopGearApi.Test)
-* [Features e casos de uso do Website](https://github.com/ricardosa1992/TopGearWebSite/tree/master/WebSiteTeste)
+* [Features e casos de uso do Website](https://github.com/ricardosa1992/TopGearWebSite/tree/master/TopGearWebSite.test)
 
 ## Qualidade de Projeto  
 A qualidade de projeto será definida com base em duas métricas:
