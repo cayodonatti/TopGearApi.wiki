@@ -18,14 +18,14 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ### Cliente
 
-![UseCaseCliente](https://imgur.com/o6JhEeR.png)
+![UseCaseCliente](https://imgur.com/eIyv3b7.png)
 
-| Caso de Uso      |                 Descrição                        |
-|:----------------:|:------------------------------------------------:|
-| Efetuar Cadastro | O cliente pode se cadastrar no sistema           | 
-| Efetuar Reserva  | O cliente pode fazer a reserva de veículos       |
-| Consultar Reserva| O cliente pode consultar as suas reservas        |
-| Cancelar Reserva | O cliente pode cancelar uma reserva              |
+| Caso de Uso       |                 Descrição                        |
+|:-----------------:|:------------------------------------------------:|
+| Efetuar Cadastro  | O cliente pode se cadastrar no sistema           | 
+| Efetuar Reserva   | O cliente pode fazer a reserva de veículos       |
+| Consultar Reserva | O cliente pode consultar as suas reservas        |
+| Cancelar Reserva  | O cliente pode cancelar uma reserva              |
 
 ### Requisitos Funcionais
 | Identificador |                 Descrição                        |Prioridade|Depende |
