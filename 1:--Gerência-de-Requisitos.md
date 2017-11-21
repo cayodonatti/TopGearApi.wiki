@@ -10,6 +10,12 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ![UseCaseEmpresa](https://imgur.com/Tmb0nZ2.png)
 
+| Caso de Uso      |                 Descrição                        |
+|:----------------:|:------------------------------------------------:|
+| Cadastrar Agência| O administrador do sistema pode cadastrar agências no sistema| 
+| RF2           | O sistema deve permitir o cadastro dos veículos  |
+| RF3           | O sistema deve permitir o cadastro de seguros    |
+
 ### Cliente
 
 ![UseCaseCliente](https://imgur.com/ynzX6w4.png)
