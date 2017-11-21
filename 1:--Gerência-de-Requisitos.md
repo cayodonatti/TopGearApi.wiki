@@ -24,8 +24,8 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 |:----------------:|:------------------------------------------------------------------------------------:|
 | Efetuar Cadastro | O cliente pode se cadastrar no sistema                                               | 
 | Efetuar Reserva  | O cliente pode fazer a reserva de veículos                                           |
-| Consultar Reserva  | O cliente pode consultar as suas reservas                                          |
-| Cancelar Reserva  | O cliente pode cancelar uma reserva                                                 |
+| Consultar Reserva| O cliente pode consultar as suas reservas                                            |
+| Cancelar Reserva | O cliente pode cancelar uma reserva                                                  |
 
 ### Requisitos Funcionais
 | Identificador |                 Descrição                        |Prioridade|Depende |
