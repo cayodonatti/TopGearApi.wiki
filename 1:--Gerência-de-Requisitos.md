@@ -8,7 +8,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 ## Diagrama de Casos de Uso
 ### Empresa
 
-![UseCaseEmpresa](https://imgur.com/Tmb0nZ2.png)
+![UseCaseEmpresa](https://imgur.com/LTK6f5S.png)
 
 | Caso de Uso      |                 Descrição                                                            |
 |:----------------:|:------------------------------------------------------------------------------------:|
