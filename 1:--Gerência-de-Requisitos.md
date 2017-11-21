@@ -14,6 +14,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 |:----------------:|:------------------------------------------------------------------------------------:|
 | Cadastrar Agência| O administrador do sistema pode cadastrar agências como local de retirada ou entrega | 
 | Cadastrar Veículo| O administrador do sistema pode cadastrar veículos em uma agência                    |
+| Finalizar Reserva| O administrador do sistema pode finalizar a reserva de um cliente                    |
 
 ### Cliente
 
