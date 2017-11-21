@@ -18,7 +18,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ### Cliente
 
-![UseCaseCliente](https://imgur.com/ynzX6w4.png)
+![UseCaseCliente](https://imgur.com/o6JhEeR.png)
 
 | Caso de Uso      |                 Descrição                        |
 |:----------------:|:------------------------------------------------:|
