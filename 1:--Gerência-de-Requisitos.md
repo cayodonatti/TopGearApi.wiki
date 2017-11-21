@@ -50,7 +50,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 | RNF2          | Banco de dados, persistente para armazenar os dados                                  |         |
 | RNF3          | Integridade e segurança nos dados armazenados                                        |         |
 | RNF4          | Use de Design responsivo nas interfaces Gráficas                                     |         |
-| RNF5         | Compatibilidade mínima com navegadores Mozilla Firefox e Google Chrome               |         |
+| RNF5          | Compatibilidade mínima com navegadores Mozilla Firefox e Google Chrome               |         |
 
 ### Regras de Negócios
 | Identificador | Descrição                                                                                                                         |Prioridade| Depende |
