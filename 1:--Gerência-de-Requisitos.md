@@ -29,7 +29,7 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ### Requisitos Funcionais
 | Identificador |                 Descrição                        | Prioridade | Depende  |
-|---------------|=-------------------------------------------------|------------|----------|
+|---------------|--------------------------------------------------|------------|----------|
 | RF1           | O sistema deve permitir o cadastro de categorias de veículos                                                        |   Alta |         |
 | RF2           | O sistema deve permitir o cadastro dos veículos  |   Alta |   RF1   |
 | RF3           | O sistema deve permitir o cadastro de seguros    |   Média|         |
