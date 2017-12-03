@@ -75,5 +75,14 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 | É retirada / é entregue | Uma locação estipula agências para retirada e entrega do veículo |
 
 
+## Casos de uso básicos
+Seguem abaixo figuras representando os casos de uso básicos na linguagem PMfH (Paint Models from Hell).
+
+### Consultar veículos disponíveis
+![](https://i.imgur.com/sJBzz78.png)
+
+### Reservar veículo
+![](https://i.imgur.com/bKhk476.png)
+
 ## Cenários
 Os cenários estão disponíveis em [nosso GoogleDrive. ](https://docs.google.com/document/d/1luhWhSyN4kSIfNgVZ3Q-vpLCI7_JFvhIGvDYrqiqW48/edit?usp=sharing)  
