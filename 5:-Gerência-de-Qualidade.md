@@ -27,14 +27,14 @@ A qualidade de projeto será definida com base em duas métricas:
 * Média das notas nas disciplinas
 
 ### Pontuação planejada/entregue por sprint
-![Gráfico 1](https://i.imgur.com/i2FXWBk.png)
+![Gráfico 1](https://i.imgur.com/jAj4sS2.png)
 
 Por se tratar de uma única variável avaliada ao longo do tempo foi escolhido o gráfico XMr. O gráfico superior mostra a progressão da porcentagem entregue em relação à uma média superior e inferior aceitável, enquanto o gráfico inferior mostrar a progressão da variação entre as porcentagens entregues em cada sprint.
 
 ### Média das notas nas disciplinas
 Acreditamos que os professores têm capacidade de fazer uma avaliação mais completa do trabalho do que nós alunos. Dessa forma, a média das notas obtidas também será uma métrica de qualidade, uma espécie de feedback do "cliente final".  
 
-![Média das notas](https://i.imgur.com/xVMe2Iq.png)
+![Média das notas](https://i.imgur.com/VZGfgTC.png)
 
 O gráfico gerado é do tipo X-Bar R, mostrando as médias obtidas no gráfico superior e a variação das notas no gráfico inferior.
 
