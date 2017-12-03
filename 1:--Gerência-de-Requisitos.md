@@ -22,10 +22,10 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 | Caso de Uso       |                 Descrição                        |
 |-------------------|--------------------------------------------------|
-| Efetuar Cadastro  | O cliente pode se cadastrar no sistema           | 
-| Efetuar Reserva   | O cliente pode fazer a reserva de veículos       |
-| Consultar Reserva | O cliente pode consultar as suas reservas        |
-| Cancelar Reserva  | O cliente pode cancelar uma reserva              |
+| Efetuar Cadastro  | O cliente precisa se cadastrar no sistema para liberar as outras operações           | 
+| Efetuar Reserva   | O cliente pode reservar veículos para retirada nas lojas físicas       |
+| Consultar Reserva | O cliente pode consultar as reservas que efetuou        |
+| Cancelar Reserva  | O cliente pode cancelar uma reserva efetuada por ele             |
 
 ### Requisitos Funcionais
 | Identificador |                 Descrição                        | Prioridade | Depende  |
@@ -68,9 +68,12 @@ Na devolução do veículo, deve ser atualizada a localização do veículo. O v
 
 ![Diagrama de Classes](https://imgur.com/PxqYyNH.png)
 
+| Relação               | Descrição                                                                    |
+|-----------------------|------------------------------------------------------------------------------|
+| Está Cadastrada       | Um carro pode estar ligado à uma agência em específico |
+| Está localizado | Um carro pode estar localizado em uma agência, só podendo ser retirado nesta |
+| É retirada / é entregue | Uma locação estipula agências para retirada e entrega do veículo |
+
+
 ## Cenários
 Os cenários estão disponíveis em [nosso GoogleDrive. ](https://docs.google.com/document/d/1luhWhSyN4kSIfNgVZ3Q-vpLCI7_JFvhIGvDYrqiqW48/edit?usp=sharing)  
-
-## Modelagem de Processos
-### Processo de Locação
-O Processo de locação está disponível [ no nosso GoogleDrive. ](https://lh3.googleusercontent.com/1HN6qvIiBSydFEqTtyVQfWgl4XbBvoC3dD8XUiRUZ7iLXio1XOhr4sDMBCv1mpDzdC_koKNGCdN4BNA=w1366-h613-rw=Shared ) 
