@@ -84,5 +84,8 @@ Seguem abaixo figuras representando os casos de uso básicos na linguagem PMfH (
 ### Reservar veículo
 ![](https://i.imgur.com/bKhk476.png)
 
+### Finalizar Reserva
+![](https://i.imgur.com/wgqzUWN.png)
+
 ## Cenários
 Os cenários estão disponíveis em [nosso GoogleDrive. ](https://docs.google.com/document/d/1luhWhSyN4kSIfNgVZ3Q-vpLCI7_JFvhIGvDYrqiqW48/edit?usp=sharing)  
