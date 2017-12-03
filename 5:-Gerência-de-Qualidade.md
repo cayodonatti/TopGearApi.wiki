@@ -37,3 +37,7 @@ Acreditamos que os professores têm capacidade de fazer uma avaliação mais com
 ![Média das notas](https://i.imgur.com/m02CBXA.png)
 
 O gráfico gerado é do tipo X-Bar R, mostrando as médias obtidas no gráfico superior e a variação das notas no gráfico inferior.
+
+## Gerência de Qualidade e Desenvolvimento
+
+A gestão da qualidade do projeto, ao garantir que este fosse construído da melhor forma, facilitou bastante o processo de desenvolvimento. Ao longo do trabalho, houveram diversas alterações no escopo e nos requisitos inicialmente propostos, e, graças à qualidade garantida do projeto, as alterações foram mais facilmente implementadas e testadas automaticamente, reduzindo os custos da equipe com testes e correções.
